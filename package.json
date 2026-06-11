@@ -1,0 +1,21 @@
+{
+  "name": "aurum-github-io",
+  "version": "1.0.0",
+  "description": "AURUM LAB Prague - Jewelry workshop website",
+  "type": "module",
+  "scripts": {
+    "dev": "python -m http.server 8000",
+    "build": "echo 'Static site - no build step required'",
+    "lint": "echo 'No linter configured'"
+  },
+  "keywords": [
+    "jewelry",
+    "prague",
+    "static-site"
+  ],
+  "author": "AURUM LAB Prague",
+  "license": "MIT",
+  "dependencies": {
+    "@vercel/speed-insights": "^1.0.12"
+  }
+}
